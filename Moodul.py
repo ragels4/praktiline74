@@ -40,7 +40,7 @@ def emaili_saatmine():
     kiri="Tere, see on testkiri!"
     smtp_server="smtp.gmail.com"
     port=587
-    password="sqmq vlwg lvkg lhhg"
+    password="niga123"
     message=EmailMessage()
     message.set_content(kiri)
     message["Subject"]="Testkiri"
