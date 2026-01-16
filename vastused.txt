@@ -1,0 +1,3 @@
+Mis on python?:programmerimiskeel
+Mis värvi on lumi?:valge
+Mis värvi taevas?:sinine
