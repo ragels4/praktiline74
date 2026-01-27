@@ -29,7 +29,7 @@ def emaili_saatmine_kasutajale(nimi, email, result):
     """
     smtp_server="smtp.gmail.com"
     port=587 #465
-    password="sqmq vlwg lvkg lhhg"
+    password="i forgor"
     message=EmailMessage()
     message.set_content(kiri)
     message["Subject"]="Test"
